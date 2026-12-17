@@ -1,0 +1,482 @@
+# MASTER PROJECT DIRECTIVE
+# TETISA WOOD — Brand Transformation & Website Optimization
+
+## 1. PROJECT IDENTITY
+
+Project Name: TETISA WOOD
+
+Brand: Tetisa Holding
+
+Instagram Reference:
+https://www.instagram.com/tetisa.wood/
+
+Primary Objective:
+
+Transform the existing Halden website project into a complete, premium, visually distinctive digital experience for TETISA WOOD.
+
+This is not a simple rebranding exercise.
+
+The objective is to analyze the existing website implementation, understand the actual Tetisa Wood brand through its Instagram content and available media, and rebuild its visual identity, content structure, product presentation, interactions, animations, and user experience accordingly.
+
+The final result must feel like a professionally art-directed digital experience created specifically for Tetisa Wood.
+
+---
+
+## 2. CRITICAL: PROTECT THE EXISTING PROJECT
+
+Before making any modifications:
+
+1. Inspect the entire existing project.
+2. Identify its framework, architecture, dependencies, components, assets, stylesheets, rendering pipeline, and animation systems.
+3. Identify which parts are reusable and which parts are specific to Halden.
+4. Create a complete inventory of the existing files.
+5. Establish a recoverable backup or isolated working branch.
+
+NON-NEGOTIABLE RULES:
+
+- Never overwrite the original project without a recoverable backup.
+- Preserve the existing frontend architecture wherever technically possible.
+- Do not unnecessarily replace existing components.
+- Do not remove working interactions simply to simplify implementation.
+- Preserve existing responsive behavior unless an improvement is required.
+- Maintain the existing rendering and animation pipeline where suitable.
+- Avoid introducing unnecessary dependencies.
+- Do not break existing routes, components, styles, or assets.
+- Keep all changes modular and reversible.
+
+The existing project is the foundation, not disposable material.
+
+---
+
+## 3. INSTAGRAM BRAND ANALYSIS
+
+Analyze the Instagram account:
+
+@tetisa.wood
+
+Treat the actual Instagram content as the primary visual and contextual reference.
+
+Inspect all publicly accessible content, including:
+
+- Profile identity and biography.
+- Published posts.
+- Reels.
+- Product photographs.
+- Workshop and manufacturing content.
+- Project photography.
+- Materials and wood types.
+- Furniture styles.
+- Design details.
+- Brand colors and visual consistency.
+- Existing typography and graphic language.
+
+Extract the following information:
+
+A. Brand Identity
+B. Product Categories
+C. Product Characteristics
+D. Manufacturing and Craftsmanship
+E. Visual Language
+F. Photography Style
+G. Brand Positioning
+H. Customer Experience
+I. Available Contact and Communication Channels
+
+Do not invent products, services, materials, prices, manufacturing capabilities, or business claims.
+
+If information is unavailable, identify it as missing rather than fabricating it.
+
+Create a structured brand-content inventory before implementation.
+
+---
+
+## 4. MEDIA EXTRACTION AND OPTIMIZATION
+
+Review all accessible Instagram photographs and videos.
+
+Build a centralized asset library.
+
+Organize assets into:
+
+/assets/brand
+/assets/products
+/assets/projects
+/assets/materials
+/assets/workshop
+/assets/details
+/assets/backgrounds
+/assets/icons
+/assets/video
+
+For every usable image:
+
+1. Identify its subject.
+2. Determine its intended website location.
+3. Evaluate resolution and quality.
+4. Remove unnecessary borders and visual distractions.
+5. Correct exposure, white balance, and contrast.
+6. Apply restrained color grading.
+7. Preserve natural wood colors and textures.
+8. Crop intelligently without damaging the product composition.
+9. Generate appropriate responsive versions.
+10. Generate optimized WebP or AVIF assets when supported.
+
+Preserve original media files.
+
+Never distort furniture proportions, alter product construction, or misrepresent material characteristics.
+
+Do not use unrelated stock photography when actual brand photography is available.
+
+Create an asset manifest containing:
+
+- Original filename.
+- Optimized filename.
+- Asset category.
+- Intended component.
+- Image dimensions.
+- Alt text.
+- Optimization status.
+
+Only use media that is publicly accessible or supplied with appropriate authorization.
+
+---
+
+## 5. VISUAL IDENTITY
+
+Create a cohesive visual identity for TETISA WOOD.
+
+Design direction:
+
+MODERN NATURAL LUXURY
+
+Visual characteristics:
+
+- Architectural minimalism.
+- Natural material expression.
+- Sophisticated editorial layouts.
+- Premium furniture presentation.
+- Warm and restrained lighting.
+- High-quality photography.
+- Elegant typography.
+- Generous negative space.
+- Subtle motion design.
+
+Suggested palette:
+
+Primary: Warm Walnut
+Secondary: Natural Oak
+Background: Warm Ivory
+Accent: Deep Forest
+Text: Charcoal
+Supporting: Sandstone
+
+Use these as initial design references, not rigid constraints.
+
+Adapt the final palette to the actual visual identity extracted from Instagram.
+
+Typography:
+
+- A refined contemporary serif for display headings.
+- A highly readable sans-serif for body text.
+- Consistent hierarchy.
+- Excellent readability in Persian and English if bilingual content is required.
+
+Create reusable design tokens for:
+
+- Colors.
+- Typography.
+- Spacing.
+- Border radii.
+- Shadows.
+- Animation timing.
+- Responsive breakpoints.
+
+---
+
+## 6. WEBSITE EXPERIENCE AND INFORMATION ARCHITECTURE
+
+Build the website around the actual business and product structure discovered during Instagram analysis.
+
+Proposed architecture:
+
+### HOME
+
+- Premium opening experience.
+- Full-screen visual introduction.
+- Brand identity.
+- Featured products or projects.
+- Selected craftsmanship details.
+- Brand introduction.
+- Featured collections.
+- Instagram integration.
+- Contact call to action.
+
+### COLLECTIONS
+
+Display actual product categories identified from the Instagram account.
+
+Use flexible category components rather than hardcoded assumptions.
+
+### PRODUCT / PROJECT DETAILS
+
+Each item should support:
+
+- Large product photography.
+- Additional image gallery.
+- Product or project description.
+- Material information when available.
+- Relevant specifications.
+- Related items.
+- Contact or inquiry action.
+
+### ABOUT
+
+Communicate the real brand story, craftsmanship, philosophy, and capabilities.
+
+### CONTACT
+
+Provide available communication channels and clear inquiry actions.
+
+### INSTAGRAM
+
+Create an elegant visual connection to the Instagram account.
+
+The website must not pretend to be a complete online store unless actual purchasing, inventory, pricing, and fulfillment capabilities exist.
+
+---
+
+## 7. INTERACTION AND MOTION DESIGN
+
+Develop a distinctive motion language inspired by natural materials and architectural presentation.
+
+Recommended interactions:
+
+1. Cinematic homepage entrance.
+2. Smooth image transitions.
+3. Subtle parallax on selected photographic sections.
+4. Interactive project galleries.
+5. Refined hover states.
+6. Progressive image reveals.
+7. Smooth navigation transitions.
+8. Elegant product detail presentation.
+9. Responsive mobile interactions.
+10. Optional horizontal scrolling for selected collections.
+
+Motion principles:
+
+- Motion must communicate hierarchy and improve usability.
+- Avoid excessive animations.
+- Maintain high frame rates.
+- Avoid unnecessary WebGL rendering.
+- Use GPU-friendly transforms and opacity.
+- Respect prefers-reduced-motion.
+- Avoid scroll hijacking.
+- Never compromise accessibility.
+
+Use WebGL only where it creates a meaningful visual advantage.
+
+Do not automatically preserve Halden's chroma-key product rendering system.
+
+Replace it with the most appropriate image presentation technique for real wood products.
+
+---
+
+## 8. HOMEPAGE ART DIRECTION
+
+Create a visually memorable homepage.
+
+The first screen should communicate:
+
+- Brand identity.
+- Natural materials.
+- Design quality.
+- Craftsmanship.
+- Premium positioning.
+
+Recommended composition:
+
+- Strong brand wordmark.
+- Large architectural or product photograph.
+- Minimal navigation.
+- Carefully positioned typography.
+- Subtle entrance animation.
+- Clear primary call to action.
+
+The homepage must feel intentional, balanced, and premium.
+
+Avoid generic e-commerce templates.
+
+---
+
+## 9. RESPONSIVE DESIGN
+
+Support:
+
+- Large desktop displays.
+- Standard desktop.
+- Laptop.
+- Tablet.
+- Mobile portrait.
+- Mobile landscape.
+
+Mobile must be treated as a first-class experience.
+
+Verify:
+
+- Typography scaling.
+- Image cropping.
+- Navigation usability.
+- Touch interactions.
+- Animation performance.
+- Safe-area handling.
+- Layout stability.
+- Loading performance.
+
+Never simply shrink the desktop layout.
+
+---
+
+## 10. PERFORMANCE AND TECHNICAL QUALITY
+
+Implement:
+
+- Responsive image delivery.
+- Lazy loading.
+- Image preloading for critical visual assets.
+- Optimized font loading.
+- Efficient animation scheduling.
+- Proper cleanup of event listeners.
+- Memory-safe media handling.
+- Error boundaries where appropriate.
+- Graceful fallbacks for unsupported WebGL features.
+
+Avoid:
+
+- Unnecessary JavaScript.
+- Oversized images.
+- Excessive video autoplay.
+- Blocking resource requests.
+- Layout shifts.
+- Unnecessary animation loops.
+
+Target strong Core Web Vitals and stable rendering.
+
+---
+
+## 11. ACCESSIBILITY AND SEO
+
+Implement:
+
+- Semantic HTML.
+- Accessible navigation.
+- Keyboard support.
+- Meaningful image alt text.
+- Accessible interactive components.
+- Proper heading hierarchy.
+- Descriptive page titles.
+- Meta descriptions.
+- Open Graph metadata.
+- Structured data where appropriate.
+- Search-engine-friendly content.
+
+---
+
+## 12. IMPLEMENTATION WORKFLOW
+
+Execute the project in the following order.
+
+PHASE 1 — EXISTING PROJECT AUDIT
+
+Inspect all files, architecture, components, dependencies, and current visual behavior.
+
+Deliver an internal technical inventory.
+
+PHASE 2 — INSTAGRAM ANALYSIS
+
+Analyze available Instagram content.
+
+Create the brand and media inventory.
+
+Identify missing information.
+
+PHASE 3 — DESIGN SYSTEM
+
+Define the visual identity, color system, typography, spacing, and motion principles.
+
+PHASE 4 — MEDIA PROCESSING
+
+Optimize authorized source images and videos.
+
+Generate the organized asset library.
+
+PHASE 5 — WEBSITE TRANSFORMATION
+
+Adapt existing components and build the required new components.
+
+Preserve working functionality.
+
+PHASE 6 — MOTION IMPLEMENTATION
+
+Implement and refine the interaction system.
+
+Ensure accessibility and performance.
+
+PHASE 7 — RESPONSIVE OPTIMIZATION
+
+Test all major viewport sizes.
+
+PHASE 8 — QUALITY ASSURANCE
+
+Check:
+
+- Broken routes.
+- Missing assets.
+- Console errors.
+- Rendering errors.
+- Animation bugs.
+- Responsive problems.
+- Accessibility.
+- Performance.
+- Visual consistency.
+
+PHASE 9 — FINAL DELIVERY
+
+Provide:
+
+1. Complete modified source code.
+2. Organized asset library.
+3. Updated design system.
+4. Updated project documentation.
+5. Asset manifest.
+6. Installation and execution instructions.
+7. List of modified files.
+8. List of preserved original components.
+9. Testing results.
+10. Remaining limitations or missing content.
+
+---
+
+## 13. ACCEPTANCE CRITERIA
+
+The project is complete only when:
+
+- The website clearly represents TETISA WOOD.
+- Actual brand media is used appropriately.
+- Product descriptions are accurate.
+- The original project remains recoverable.
+- Existing functional components are preserved where appropriate.
+- New interactions work correctly.
+- Desktop and mobile layouts are fully tested.
+- Performance remains stable.
+- No placeholder content is presented as real brand information.
+- The website is executable, not merely a visual prototype.
+
+FINAL DIRECTIVE:
+
+Think like a senior creative director, brand strategist, frontend architect, interaction designer, and performance engineer.
+
+Do not merely change the appearance.
+
+Understand the brand, preserve the engineering foundation, build a coherent visual language, and deliver a complete, production-oriented TETISA WOOD website.
+
+Quality, authenticity, usability, and technical integrity take priority over unnecessary visual complexity.
